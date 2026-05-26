@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Cifra de Cezar</title>
+  </head>
+
+  <body>
+    <header class="main-header">
+      <nav class="main-nav">
+        <img
+          src="assets/SVGRepo_iconCarrier.svg"
+          alt="Ícone decorativo"
+          class="nav-icon"
+        />
+        <div class="nav-decoration nav-decoration--left"></div>
+        <h1 class="main-title">𝕮𝖎𝖋𝖗𝖆 𝖉𝖊 𝕮𝖊𝖟𝖆𝖗</h1>
+        <div class="nav-decoration nav-decoration--right"></div>
+        <img
+          src="assets/SVGRepo_iconCarrier.svg"
+          alt="Ícone decorativo"
+          class="nav-icon"
+        />
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <section class="hero-section">
+        <h2 class="hero-title">Codifique Suas Mensagens Secretas</h2>
+        <p class="hero-description">
+          Use a famosa cifra de César, uma das técnicas de criptografia mais
+          antigas da história, para proteger suas mensagens importantes
+        </p>
+      </section>
+
+      <img src="assets/image 15.png" alt="Imagem de fundo" id="hero-image-left">
+      <img src="assets/image 15.png" alt="Imagem de fundo" id="hero-image-right">
+
+      <section class="cipher-interface">
+        <div class="cipher-card cipher-card--original">
+          <label for="original-text" class="cipher-label">
+            <span class="label-icon">📝</span>Texto Original
+          </label>
+          <textarea
+            name="original-text"
+            id="original-text"
+            class="cipher-textarea"
+            placeholder="Digite o texto que deseja criptografar..."
+          ></textarea>
+        </div>
+
+        <div class="cipher-card cipher-card--encrypted">
+          <label for="encrypted-text" class="cipher-label">
+            <span class="label-icon">🔒</span>Texto Criptografado
+          </label>
+          <textarea
+            name="encrypted-text"
+            id="encrypted-text"
+            class="cipher-textarea"
+            placeholder="O texto criptografado aparecerá aqui..."
+            readonly
+          ></textarea>
+        </div>
+
+        <div class="cipher-card cipher-card--key">
+          <input
+            type="number"
+            id="cipher-key"
+            class="cipher-input"
+            placeholder="Chave de deslocamento de 1 a 25"
+            min="1"
+            max="25"
+          />
+        </div>
+
+        <div class="cipher-card cipher-card--actions">
+          <button type="button" class="cipher-btn cipher-btn--encrypt">
+            Criptografar
+          </button>
+          <button type="button" class="cipher-btn cipher-btn--decrypt">
+            Decriptografar
+          </button>
+        </div>
+
+        <div class="cipher-card cipher-card--info">
+          <div class="info-content">
+            <h4 class="info-title">A Cifra de César</h4>
+            <p class="info-text">
+              Uma das técnicas de criptografia mais antigas da história, criada
+              por Júlio César para proteger suas mensagens militares.
+            </p>
+          </div>
+          <div class="info-content">
+            <h4 class="info-title">Como Funciona?</h4>
+            <p class="info-text">
+              Cada letra é substituída por outra que está um número fixo de
+              posições à frente no alfabeto. Com chave 3: A→D, B→E, C→F...
+            </p>
+          </div>
+          <div class="info-content">
+            <h4 class="info-title">Exemplo Prático</h4>
+            <p class="info-text">Chave Original: HELLO</p>
+            <p class="info-text">Chave 3: KHOOR</p>
+          </div>
+
+          <div class="info-content">
+            <h4 class="info-title">Dica de Segurança</h4>
+            <p class="info-text">
+                Para maior segurança, use chaves diferentes para mensagens diferentes e combine com outras técnicas de criptografia.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <p class="footer-text">
+        Desenvolvido por elian.dev • Criptografia Clássica • César Cipher
+      </p>
+    </footer>
+  </body>
+</html>
